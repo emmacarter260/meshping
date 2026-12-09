@@ -1,0 +1,1 @@
+{"description":"Connectivity check service: status page, outbound-IP report and WebSocket echo for link checks.","license":"MIT","main":"index.js","name":"meshping","scripts":{"start":"node index.js"},"version":"1.0.0"}
